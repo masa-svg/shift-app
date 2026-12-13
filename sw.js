@@ -1,5 +1,5 @@
 /* 圏外でも開けるように、アプリ一式を端末に保存しておく（Service Worker） */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `shift-app-${VERSION}`;
 const FILES = [
   './', 'index.html', 'app.css', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png',
